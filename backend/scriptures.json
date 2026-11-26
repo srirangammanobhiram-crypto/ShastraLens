@@ -1,0 +1,92 @@
+[
+  {
+    "id": "isha-1",
+    "category": "Philosophy & Upanishads",
+    "source_name": "Isha Upanishad, Verse 1",
+    "sanskrit_devanagari": "ईशावास्यमिदं सर्वं यत्किञ्च जगत्यां जगत्। तेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम्॥",
+    "iast": "īśāvāsyam idaṁ sarvaṁ yat kiñca jagatyāṁ jagat | tena tyaktena bhuñjīthā mā gṛdhaḥ kasya svid dhanam ||",
+    "human_translation": "All this—whatever exists in this changing universe—is pervaded by the Divine. Enjoy it with a spirit of renunciation; do not covet anyone's wealth.",
+    "word_breakdown": [
+      { "word": "ईशा", "meaning": "by the Lord / Divine", "grammar": "Instrumental singular", "nuance": "Refers to the supreme indwelling consciousness." },
+      { "word": "आवास्यम्", "meaning": "to be pervaded / enveloped", "grammar": "Gerundive", "nuance": "Implies sacred presence in all matter." },
+      { "word": "इदम्", "meaning": "this", "grammar": "Pronoun", "nuance": "Points to the manifest world." },
+      { "word": "सर्वम्", "meaning": "all / everything", "grammar": "Nominative singular", "nuance": "Totality of existence." },
+      { "word": "त्यक्तेन", "meaning": "through renunciation", "grammar": "Instrumental singular", "nuance": "Detached enjoyment, not forced deprivation." },
+      { "word": "भुञ्जीथाः", "meaning": "you should enjoy / sustain", "grammar": "Potential mood", "nuance": "Means both 'enjoy' and 'protect'." },
+      { "word": "मा गृधः", "meaning": "do not covet", "grammar": "Prohibitive + Aorist", "nuance": "Warning against greed." }
+    ],
+    "insights": {
+      "context": "Isha Upanishad (Shukla Yajurveda), Verse 1",
+      "theme": "Detached Stewardship & Unity",
+      "key_message": "Live in the world with gratitude and non-greed, recognizing the sacred in all things."
+    },
+    "citation": "Isha Upanishad 1 — Standard Vedantic Translation (Swami Gambhirananda / IITK Reference)"
+  },
+  {
+    "id": "chanakya-1",
+    "category": "Ethics & Niti",
+    "source_name": "Chanakya Niti, Chapter 4, Verse 5",
+    "sanskrit_devanagari": "विद्वत्त्वं च नृपत्वं च नैव तुल्यं कदाचन। स्वदेशे पूज्यते राजा विद्वान् सर्वत्र पूज्यते॥",
+    "iast": "vidvattvaṁ ca nṛpatvaṁ ca naiva tulyaṁ kadācana | svadeśe pūjyate rājā vidvān sarvatra pūjyate ||",
+    "human_translation": "Scholarship and kingship can never be compared: a king is honored only in his own kingdom, whereas a scholar is respected everywhere.",
+    "word_breakdown": [
+      { "word": "विद्वत्त्वम्", "meaning": "scholarship / wisdom", "grammar": "Abstract noun", "nuance": "True mastery of knowledge, not mere literacy." },
+      { "word": "नृपत्वम्", "meaning": "kingship / sovereignty", "grammar": "Abstract noun", "nuance": "Political or territorial power." },
+      { "word": "न एव", "meaning": "never indeed", "grammar": "Indeclinable", "nuance": "Strong negation." },
+      { "word": "तुल्यम्", "meaning": "equal / comparable", "grammar": "Adjective", "nuance": "Of equal measure." },
+      { "word": "स्वदेशे", "meaning": "in one's own country", "grammar": "Locative singular", "nuance": "Limited by geographical borders." },
+      { "word": "पूज्यते", "meaning": "is honored / revered", "grammar": "Passive present", "nuance": "Commanding deep respect." },
+      { "word": "सर्वत्र", "meaning": "everywhere", "grammar": "Indeclinable", "nuance": "Universal, borderless value of knowledge." }
+    ],
+    "insights": {
+      "context": "Chanakya Niti (Classical Indian Political & Ethical Treatise)",
+      "theme": "Supremacy of Knowledge over Power",
+      "key_message": "Authority is local, but wisdom commands universal respect."
+    },
+    "citation": "Chanakya Niti 4.5 — Classical Subhashita & Niti Corpus"
+  },
+  {
+    "id": "ayurveda-1",
+    "category": "Ayurveda & Science",
+    "source_name": "Sushruta Samhita, Sutrasthana 15.41",
+    "sanskrit_devanagari": "समदोषः समाग्निश्च समधातुमलक्रियः। प्रसन्नात्मेन्द्रियमनाः स्वस्थ इत्यभिधीयते॥",
+    "iast": "samadoṣaḥ samāgniś ca samadhātumalakriyaḥ | prasannātmendriyamanāḥ svastha ity abhidhīyate ||",
+    "human_translation": "One whose doshas (bodily humors), digestive fire, tissues, and excretory functions are in balance, and whose soul, senses, and mind are calm and joyful, is called truly healthy.",
+    "word_breakdown": [
+      { "word": "समदोषः", "meaning": "balanced doshas", "grammar": "Bahuvrihi compound", "nuance": "Equilibrium of Vata, Pitta, and Kapha—not 'faults' as literal MT translates." },
+      { "word": "समाग्निः", "meaning": "balanced digestive fire", "grammar": "Bahuvrihi compound", "nuance": "Agni means metabolic and digestive strength, not literal fire." },
+      { "word": "समधातु", "meaning": "balanced tissues", "grammar": "Compound", "nuance": "Seven bodily tissues (Saptadhatu)." },
+      { "word": "प्रसन्न", "meaning": "calm / cheerful / clear", "grammar": "Past participle", "nuance": "Mental and spiritual serenity." },
+      { "word": "स्वस्थः", "meaning": "healthy (established in self)", "grammar": "Compound", "nuance": "Literally 'swa' (self) + 'stha' (rooted/established)." }
+    ],
+    "insights": {
+      "context": "Sushruta Samhita (Sutrasthana 15.41) — Classical Ayurvedic Medicine",
+      "theme": "Holistic Definition of Health (Swasthya)",
+      "key_message": "True health is the equilibrium of body, metabolism, senses, and mind."
+    },
+    "citation": "Sushruta Samhita, Sutrasthana 15.41 — Classical Ayurveda Compendium"
+  },
+  {
+    "id": "bg-2-47",
+    "category": "Epics & Gita",
+    "source_name": "Bhagavad Gita, Chapter 2, Verse 47",
+    "sanskrit_devanagari": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन। मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥",
+    "iast": "karmaṇy evādhikāras te mā phaleṣu kadācana | mā karma-phala-hetur bhūr mā te saṅgo 'stv akarmaṇi ||",
+    "human_translation": "You have the right to perform your duties, but never to be attached to the fruits of your actions. Do not let the results of your actions be your motive, and do not become attached to inaction.",
+    "word_breakdown": [
+      { "word": "कर्मणि", "meaning": "in action / duty", "grammar": "Locative singular", "nuance": "Refers to prescribed duty, not just any work." },
+      { "word": "एव", "meaning": "only", "grammar": "Indeclinable", "nuance": "Emphasizes exclusivity." },
+      { "word": "अधिकारः", "meaning": "right / authority", "grammar": "Nominative singular", "nuance": "Jurisdiction or control." },
+      { "word": "ते", "meaning": "is yours", "grammar": "Genitive pronoun", "nuance": "Directed to the individual." },
+      { "word": "मा", "meaning": "do not", "grammar": "Prohibitive particle", "nuance": "Negation." },
+      { "word": "फलेषु", "meaning": "in the fruits", "grammar": "Locative plural", "nuance": "Consequences or rewards of action." },
+      { "word": "कदाचन", "meaning": "at any time", "grammar": "Indeclinable", "nuance": "Under any circumstances." }
+    ],
+    "insights": {
+      "context": "Bhagavad Gita (Chapter 2, Verse 47)",
+      "theme": "Nishkama Karma (Selfless Action)",
+      "key_message": "Do your duty sincerely, without attachment to results or inaction."
+    },
+    "citation": "IIT Kanpur Gita Supersite / Heritage IIT Kanpur — Bhagavad Gita 2.47"
+  }
+]

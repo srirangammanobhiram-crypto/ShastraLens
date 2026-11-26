@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.font-serif-brand {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-sanskrit {
+  font-family: 'Noto Serif Devanagari', serif;
+}
