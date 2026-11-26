@@ -23,8 +23,7 @@ import {
   Flower2,
 } from "lucide-react";
 
-const API_BASE =
-  import.meta.env.VITE_API_URL || "https://shastralens.onrender.com";
+const API_BASE = "https://shastralens.onrender.com";
 
 const CATEGORIES = [
   {
